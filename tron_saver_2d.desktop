@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Tron 2D Screensaver
+Comment=A modern implementation of the classic Tron lightcycle game as a screensaver
+Exec=tron_saver_2d_linux
+Icon=tron_saver_2d
+Terminal=false
+Type=Application
+Categories=Utility;Application;
